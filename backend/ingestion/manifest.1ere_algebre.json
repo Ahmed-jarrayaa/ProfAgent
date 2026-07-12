@@ -1,0 +1,50 @@
+{
+  "pdf_path": "data/pdfs/1s_p2.pdf",
+  "level_code": "1ere",
+  "level_name": "1ère année de l'enseignement secondaire",
+  "language": "fr",
+  "subject_code": "algebre",
+  "subject_name": "Algèbre",
+  "chapters": [
+    {
+      "title": "Activités numériques I",
+      "page_start": 3,
+      "page_end": 22
+    },
+    {
+      "title": "Activités numériques II",
+      "page_start": 23,
+      "page_end": 38
+    },
+    {
+      "title": "Activités algébriques",
+      "page_start": 39,
+      "page_end": 54
+    },
+    {
+      "title": "Fonctions linéaires",
+      "page_start": 55,
+      "page_end": 66
+    },
+    {
+      "title": "Equations et inéquations du premier degré à une inconnue",
+      "page_start": 67,
+      "page_end": 82
+    },
+    {
+      "title": "Fonctions affines",
+      "page_start": 83,
+      "page_end": 96
+    },
+    {
+      "title": "Systèmes de deux équations à deux inconnues",
+      "page_start": 97,
+      "page_end": 110
+    },
+    {
+      "title": "Exploitation de l'information",
+      "page_start": 111,
+      "page_end": 137
+    }
+  ]
+}

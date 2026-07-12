@@ -1,0 +1,25 @@
+{
+  "pdf_path": "data/pdfs/1s_p1.pdf",
+  "level_code": "1ere",
+  "level_name": "1ère année de l'enseignement secondaire",
+  "language": "fr",
+  "subject_code": "geometrie",
+  "subject_name": "Géométrie",
+  "chapters": [
+    {
+      "title": "Activités dans un repère",
+      "page_start": 81,
+      "page_end": 100
+    },
+    {
+      "title": "Quart de tour",
+      "page_start": 101,
+      "page_end": 116
+    },
+    {
+      "title": "Sections planes d'un solide",
+      "page_start": 117,
+      "page_end": 130
+    }
+  ]
+}
